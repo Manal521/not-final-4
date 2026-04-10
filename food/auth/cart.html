@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cravely Cart</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff; /* page background white */
+      color: #000000; /* text black */
+    }
+
+    .section-line {
+      height: 2px;
+      width: 100%;
+      background: linear-gradient(to right, #c70000, #fff, #c70000);
+      margin: 30px 0;
+    }
+
+    .cart-box {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #111; /* cart box white */
+      color: #ffffff;      /* cart text black */
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+      padding: 15px 0;
+    }
+
+    .cart-item button {
+      background: #c70000;
+      color: #fff;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .cart-item button:hover {
+      background: #fff;
+      color: #c70000;
+      border: 1px solid #c70000;
+    }
+
+    .checkout-btn {
+      padding: 10px 20px;
+      background: #c70000;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .checkout-btn:hover {
+      background: #fff;
+      color: #c70000;
+      border: 1px solid #c70000;
+    }
+
+  </style>
+</head>
+
+<body>
+
+
+</nav>
+
+
+<!-- SECTION -->
+<section style="padding:40px 20px;">
+  <div class="section-line"></div>
+  <h2 style="text-align:center; color:#c70000;">🛒 Your Cart</h2>
+  <div id="cartContainer" class="cart-box"></div>
+
+  <!-- TOTAL -->
+  <div class="cart-box" style="text-align:center;">
+    <h2>Total: $<span id="totalPrice">0</span></h2>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </div>
+
+  <div class="section-line"></div>
+</section>
+
+ <!-- ================= FOOTER ================= -->
+<footer style="background:#111; color:#fff; padding:50px 20px 20px 20px; font-family:Arial, sans-serif; box-shadow: inset 0 10px 30px rgba(255,255,255,0.05);">
+
+  <!-- Top Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin-bottom:30px;"></div>
+
+  <div class="footer-container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:30px; max-width:1200px; margin:0 auto;">
+
+    <!-- About -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Cravely</h3>
+      <p>
+        <img src="https://img.icons8.com/?size=100&id=qxIfzLMYJwk8&format=png&color=FFFFFF" alt="">
+        Fresh, Tasty & Fast Food Delivered to Your Door
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Quick Links</h3>
+      <ul style="list-style:none; padding:0;">
+        <li style="margin-bottom:10px;"><a href="./food.html" style="text-decoration:none; color:#fff; transition:0.3s;">Home</a></li>
+        <li style="margin-bottom:10px;"><a href="./menu.html" style="text-decoration:none; color:#fff; transition:0.3s;">Menu</a></li>
+        <li style="margin-bottom:10px;"><a href="./cart.html" style="text-decoration:none; color:#fff; transition:0.3s;">Add to Cart</a></li>
+        <li style="margin-bottom:10px;"><a href="about.html" style="text-decoration:none; color:#fff; transition:0.3s;">About</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Contact Us</h3>
+      <p><img src="https://img.icons8.com/?size=100&id=7880&format=png&color=FFFFFF" alt=""> 123 FastFood Street, Food City</p>
+      <p><img src="https://img.icons8.com/?size=100&id=9730&format=png&color=FFFFFF" alt=""> +123 456 7890</p>
+      <p><img src="https://img.icons8.com/?size=100&id=Y2GfpkgYNp42&format=png&color=FFFFFF" alt=""> info@fastfoodheaven.com</p>
+
+      <!-- Social Icons -->
+      <div class="socials">
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=6Fsj3rv2DCmG&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=118497&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=BrU2BBoRXiWq&format=png&color=000000" alt=""></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin:20px 0;"></div>
+
+  <!-- Footer Bottom Text -->
+  <div class="footer-bottom" style="text-align:center; font-size:14px;">
+    <p>© 2026 Cravely. All rights reserved.</p>
+  </div>
+
+</footer>
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let container = document.getElementById("cartContainer");
+let totalPrice = document.getElementById("totalPrice");
+
+// ✅ Navbar count update
+function updateCartCount() {
+  let total = cart.reduce((sum, item) => sum + (item.qty || 0), 0);
+  let countEl = document.getElementById("cart-count");
+  if (countEl) countEl.innerText = total;
+}
+
+// ✅ Render cart
+function renderCart() {
+  container.innerHTML = "";
+  let total = 0;
+
+  if (cart.length === 0) {
+    container.innerHTML = `<h2 style="text-align:center; color:#c70000;">Your cart is empty 😢</h2>`;
+    totalPrice.innerText = 0;
+    updateCartCount();
+    return;
+  }
+
+  cart.forEach((item, index) => {
+    total += item.price * item.qty;
+
+    let div = document.createElement("div");
+    div.classList.add("cart-item");
+
+    div.innerHTML = `
+      <div>
+        <h3>${item.name}</h3>
+        <p>$${item.price}</p>
+      </div>
+
+      <div style="display:flex; align-items:center; gap:5px;">
+        <button onclick="decrease(${index})">-</button>
+        <span class="item-quantity">${item.qty}</span>
+        <button onclick="increase(${index})">+</button>
+      </div>
+
+      <button onclick="removeItem(${index})">Remove</button>
+    `;
+
+    container.appendChild(div);
+  });
+
+  totalPrice.innerText = total.toFixed(2);
+  localStorage.setItem("cart", JSON.stringify(cart));
+  updateCartCount();
+}
+
+// ➕ Increase
+function increase(i) {
+  cart[i].qty++;
+  renderCart();
+}
+
+// ➖ Decrease
+function decrease(i) {
+  if (cart[i].qty > 1) {
+    cart[i].qty--;
+  } else {
+    cart.splice(i, 1);
+  }
+  renderCart();
+}
+
+// ❌ Remove item
+function removeItem(i) {
+  cart.splice(i, 1);
+  renderCart();
+}
+
+// 🛒 Checkout
+function checkout() {
+  if(cart.length === 0) {
+    alert("Your cart is empty 😢");
+    return;
+  }
+  alert("Order placed successfully 🎉");
+  cart = [];
+  renderCart();
+}
+
+// ✅ Initial load
+renderCart();
+</script>
+<script src="./navbar.js"></script>
+</body>
+</html>

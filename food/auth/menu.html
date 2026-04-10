@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Menu Page</title>
+</head>
+<body style="margin:0; font-family:Arial, sans-serif; background:#f5f5f5;">
+<style>
+  /* Cart count circle */
+  #cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #c70000;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Make cart link relative for absolute span */
+  .cart-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+</style>
+
+
+<script>
+  // Logout function
+  function logout() {
+    alert('You have logged out!');
+    // window.location.href = 'login.html';
+  }
+
+  // Neon underline hover effect
+  document.querySelectorAll('nav ul li a').forEach(link => {
+    const underline = link.querySelector('span:last-child'); // last span is underline
+    link.addEventListener('mouseover', () => { underline.style.width = '100%'; });
+    link.addEventListener('mouseout', () => { underline.style.width = '0%'; });
+  });
+</script>
+
+  <!-- MENU SECTION -->
+  <section style="background:#fff; padding:40px 20px;">
+
+    <!-- TOP LINE -->
+    <div style="height:2px; background:linear-gradient(to right,#c70000,#fff,#c70000); margin:20px 0;"></div>
+
+    <!-- HEADING -->
+    <h2 style="text-align:center; color:#111; margin-bottom:40px;">🍽 Our Menu</h2>
+
+    <!-- BURGERS -->
+    <h2 style="text-align:center; color:#c70000; margin-bottom:20px;">Burgers</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px; margin-bottom:40px;">
+      
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2); transition:0.3s;">
+        <img src="./burger-beef.jpg" style="width:100%; border-radius:10px;">
+        <h3>Beef Burger</h3>
+        <p style="color:#c70000;">$6.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2); transition:0.3s;">
+        <img src="./burger-zinger.jpg" style="width:100%; border-radius:10px;">
+        <h3>Zinger Burger</h3>
+        <p style="color:#c70000;">$7.49</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2); transition:0.3s;">
+        <img src="./burger-smash.jpg" style="width:100%; border-radius:10px;">
+        <h3>Smash Burger</h3>
+        <p style="color:#c70000;">$8.49</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2); transition:0.3s;">
+        <img src="./burger-cheese.jpg" style="width:100%; border-radius:10px;">
+        <h3>Cheese Burger</h3>
+        <p style="color:#c70000;">$7.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- PIZZA -->
+    <h2 style="text-align:center; color:#c70000; margin-bottom:20px;">Pizza</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px; margin-bottom:40px;">
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./pizza-margherita.jpg" style="width:100%; border-radius:10px;">
+        <h3>Margherita</h3>
+        <p style="color:#c70000;">$8.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./pizza-pepperoni.jpg" style="width:100%; border-radius:10px;">
+        <h3>Pepperoni</h3>
+        <p style="color:#c70000;">$9.49</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./pizza-veggie.jpg" style="width:100%; border-radius:10px;">
+        <h3>Veggie Pizza</h3>
+        <p style="color:#c70000;">$8.49</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./pizza-barbecue.jpg" style="width:100%; border-radius:10px;">
+        <h3>BBQ Chicken</h3>
+        <p style="color:#c70000;">$9.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- WRAPS -->
+    <h2 style="text-align:center; color:#c70000; margin-bottom:20px;">Wraps</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px; margin-bottom:40px;">
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wrap-chicken.jpg" style="width:100%; border-radius:10px;">
+        <h3>Chicken Wrap</h3>
+        <p style="color:#c70000;">$5.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wrap-veggie.jpg" style="width:100%; border-radius:10px;">
+        <h3>Veggie Wrap</h3>
+        <p style="color:#c70000;">$4.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wrap-beef.jpg" style="width:100%; border-radius:10px;">
+        <h3>Beef Wrap</h3>
+        <p style="color:#c70000;">$6.49</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wrap-zinger.jpg" style="width:100%; border-radius:10px;">
+        <h3>Zinger Wrap</h3>
+        <p style="color:#c70000;">$6.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- WINGS -->
+    <h2 style="text-align:center; color:#c70000; margin-bottom:20px;">Wings</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px; margin-bottom:40px;">
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wings-spicy.jpg" style="width:100%; border-radius:10px;">
+        <h3>Spicy Wings</h3>
+        <p style="color:#c70000;">$5.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wings-bbq.jpg" style="width:100%; border-radius:10px;">
+        <h3>BBQ Wings</h3>
+        <p style="color:#c70000;">$6.49</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wings-garlic.jpg" style="width:100%; border-radius:10px;">
+        <h3>Garlic Wings</h3>
+        <p style="color:#c70000;">$6.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./wings-honey.jpg" style="width:100%; border-radius:10px;">
+        <h3>Honey Wings</h3>
+        <p style="color:#c70000;">$6.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- BEVERAGES -->
+    <h2 style="text-align:center; color:#c70000; margin-bottom:20px;">Beverages</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px; margin-bottom:40px;">
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./drink-cola.jpg" style="width:100%; border-radius:10px;">
+        <h3>Coca Cola</h3>
+        <p style="color:#c70000;">$1.99</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+      <div style="background:#111; color:#fff; padding:15px; border-radius:10px; width:220px; text-align:center; box-shadow:0 0 10px rgba(255,0,0,0.2);">
+        <img src="./drink-juice.jpg" style="width:100%; border-radius:10px;">
+        <h3>Fresh Juice</h3>
+        <p style="color:#c70000;">$2.49</p>
+        <button style="width:100%; padding:10px; background:#c70000; color:#fff; border:none; border-radius:5px; cursor:pointer;">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- BOTTOM LINE -->
+    <div style="height:2px; background:linear-gradient(to right,#c70000,#fff,#c70000); margin:30px 0;"></div>
+
+  </section>
+ <!-- ================= FOOTER ================= -->
+<footer style="background:#111; color:#fff; padding:50px 20px 20px 20px; font-family:Arial, sans-serif; box-shadow: inset 0 10px 30px rgba(255,255,255,0.05);">
+
+  <!-- Top Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin-bottom:30px;"></div>
+
+  <div class="footer-container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:30px; max-width:1200px; margin:0 auto;">
+
+    <!-- About -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Cravely</h3>
+      <p>
+        <img src="https://img.icons8.com/?size=100&id=qxIfzLMYJwk8&format=png&color=FFFFFF" alt="">
+        Fresh, Tasty & Fast Food Delivered to Your Door
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Quick Links</h3>
+      <ul style="list-style:none; padding:0;">
+        <li style="margin-bottom:10px;"><a href="./food.html" style="text-decoration:none; color:#fff; transition:0.3s;">Home</a></li>
+        <li style="margin-bottom:10px;"><a href="./menu.html" style="text-decoration:none; color:#fff; transition:0.3s;">Menu</a></li>
+        <li style="margin-bottom:10px;"><a href="./cart.html" style="text-decoration:none; color:#fff; transition:0.3s;">Add to Cart</a></li>
+        <li style="margin-bottom:10px;"><a href="about.html" style="text-decoration:none; color:#fff; transition:0.3s;">About</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Contact Us</h3>
+      <p><img src="https://img.icons8.com/?size=100&id=7880&format=png&color=FFFFFF" alt=""> 123 FastFood Street, Food City</p>
+      <p><img src="https://img.icons8.com/?size=100&id=9730&format=png&color=FFFFFF" alt=""> +123 456 7890</p>
+      <p><img src="https://img.icons8.com/?size=100&id=Y2GfpkgYNp42&format=png&color=FFFFFF" alt=""> info@fastfoodheaven.com</p>
+
+      <!-- Social Icons -->
+      <div class="socials">
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=6Fsj3rv2DCmG&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=118497&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=BrU2BBoRXiWq&format=png&color=000000" alt=""></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin:20px 0;"></div>
+
+  <!-- Footer Bottom Text -->
+  <div class="footer-bottom" style="text-align:center; font-size:14px;">
+    <p>© 2026 Cravely. All rights reserved.</p>
+  </div>
+
+</footer>
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// ✅ Save cart (navbar sync ke sath)
+function saveCart() {
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  if (typeof updateCartCount === "function") {
+    updateCartCount();
+  }
+}
+
+// ✅ Add to Cart buttons
+document.querySelectorAll("button").forEach(btn => {
+  if (btn.innerText.includes("Add to Cart")) {
+
+    let card = btn.parentElement;
+    let name = card.querySelector("h3").innerText;
+    let priceText = card.querySelector("p").innerText;
+    let price = parseFloat(priceText.replace("$","")) || 0;
+
+    // check if already in cart
+    let existingItem = cart.find(item => item.name === name);
+
+    if (existingItem) {
+      btn.style.display = "none";
+      createQtyControls(card, name, existingItem.qty);
+    }
+
+    btn.addEventListener("click", () => {
+
+      let existing = cart.find(item => item.name === name);
+
+      if (existing) {
+        existing.qty++;
+      } else {
+        cart.push({ name: name, price: price, qty: 1 });
+      }
+
+      saveCart();
+
+      btn.style.display = "none";
+      createQtyControls(card, name, 1);
+    });
+  }
+});
+
+// ✅ Create + / - controls
+function createQtyControls(card, name, qty) {
+
+  let qtyDiv = document.createElement("div");
+  qtyDiv.style.display = "flex";
+  qtyDiv.style.justifyContent = "center";
+  qtyDiv.style.alignItems = "center";
+  qtyDiv.style.gap = "10px";
+  qtyDiv.style.marginTop = "10px";
+
+  qtyDiv.innerHTML = `
+    <button class="decrease">-</button>
+    <span class="qty">${qty}</span>
+    <button class="increase">+</button>
+  `;
+
+  card.appendChild(qtyDiv);
+
+  const qtyText = qtyDiv.querySelector(".qty");
+
+  // ➕ increase
+  qtyDiv.querySelector(".increase").onclick = () => {
+    let item = cart.find(i => i.name === name);
+    item.qty++;
+    qtyText.innerText = item.qty;
+    saveCart();
+  };
+
+  // ➖ decrease
+  qtyDiv.querySelector(".decrease").onclick = () => {
+    let item = cart.find(i => i.name === name);
+
+    if (item.qty > 1) {
+      item.qty--;
+      qtyText.innerText = item.qty;
+    } else {
+      cart = cart.filter(i => i.name !== name);
+      qtyDiv.remove();
+
+      let btn = card.querySelector("button");
+      btn.style.display = "block";
+    }
+
+    saveCart();
+  };
+}
+
+// ✅ Initialize navbar count
+if (typeof updateCartCount === "function") {
+  updateCartCount();
+}
+</script>
+<script src="./navbar.js"></script>
+</body>
+</html>

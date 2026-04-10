@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Cravely</title>
+  <link rel="stylesheet" href="style2.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    #auth-container {
+      background: #222;
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(255,0,0,0.3);
+      text-align: center;
+      width: 350px;
+    }
+
+    #auth-container h2 {
+      color: #c70000;
+      margin-bottom: 20px;
+    }
+
+    #auth-container input {
+      width: 100%;
+      padding: 12px 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+
+    #auth-container button {
+      padding: 12px 20px;
+      background: #c70000;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      margin: 10px 0;
+      transition: all 0.3s ease;
+    }
+
+    #auth-container button:hover {
+      background: #fff;
+      color: #c70000;
+      transform: scale(1.05);
+    }
+
+    #auth-container a {
+      color: #c70000;
+      text-decoration: none;
+    }
+
+    .section-line {
+      height: 2px;
+      width: 60%;
+      background: linear-gradient(to right, #c70000, #fff, #c70000);
+      margin: 20px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="auth-container">
+    <h2>Login</h2>
+    <div class="section-line"></div>
+    <input type="email" id="login-email" placeholder="Email" required>
+    <input type="password" id="login-password" placeholder="Password" required>
+    <button id="login-btn">Login</button>
+    <p>Don't have an account? <a href="index.html">Sign Up</a></p>
+    <div class="section-line"></div>
+    <button id="google-btn">Continue with Google</button>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

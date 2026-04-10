@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cravely Restaurant</title>
+  <link rel="stylesheet" href="style.css">k
+  <style>
+    /* ================= GLOBAL THEME ================= */
+    body{
+      margin:0;
+      font-family:Arial, sans-serif;
+      background:#fff;
+    }
+
+    .section-line {
+      height:2px;
+      width:100%;
+      background: linear-gradient(to right, #c70000, #fff, #c70000);
+      margin:30px 0;
+    }
+
+    /* ================= ORDER BUTTON ================= */
+    button.order-btn {
+      padding:10px 20px;
+      background:#c70000;
+      color:#fff;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+      transition:all 0.3s ease;
+    }
+    button.order-btn:hover {
+      background:#fff;
+      color:#c70000;
+      transform:scale(1.1);
+    }
+
+    /* ================= CARDS ================= */
+    .cards {
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    .card {
+      background:#fff;
+      padding:15px;
+      border-radius:12px;
+      text-align:center;
+      width:250px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img {
+      width:100%;
+      border-radius:10px;
+    }
+
+    /* ================= QTY CONTROL ================= */
+    .qty-control{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      margin-top:10px;
+    }
+
+    .qty-control button{
+      background:#c70000;
+      color:#fff;
+      border:none;
+      width:28px;
+      height:28px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .qty-control span{
+      font-weight:bold;
+    }
+
+    /* ================= SERVICES ================= */
+    .service-cards{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+      margin-top:30px;
+    }
+
+    .service-card{
+      text-align:center;
+    }
+
+    .service-card img{
+      width:60px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= FEATURED ================= -->
+<section class="featured" style="background:#111; color:#fff; padding:50px 20px;">
+  <div class="section-line"></div>
+
+  <h2 style="text-align:center;">Our Specials</h2>
+
+  <div class="cards">
+
+    <div class="card">
+  <img src="./Big Mac Wraps with Special Sauce.jfif" alt="Wrap">
+  <h3 style="color: #111;">Delicious Wrap</h3>
+  <p style="color: #111;">Only $5.99</p>
+
+  <!-- ✅ ADD BUTTON (OUTSIDE) -->
+  <button class="add-btn">Add to Cart</button>
+
+  <!-- ✅ QTY CONTROL (HIDDEN) -->
+  <div class="qty-control hidden" data-name="Delicious Wrap" data-price="5.99">
+    <button class="minus">-</button>
+    <span class="qty" style="color: #111;">0</span>
+    <button class="plus">+</button>
+  </div>
+</div>
+    <div class="card">
+  <img src="./food food italian copy cheese space background tomato pepper black meal fast pizza___ (1).jfif" alt="Pizza">
+  <h3 style="color: #111;">Cheesy Pizza</h3>
+  <p style="color: #111;">Only $8.99</p>
+
+  <!-- ✅ Add to Cart button OUTSIDE -->
+  <button class="add-btn">Add to Cart</button>
+
+  <!-- ✅ Hidden controls -->
+  <div class="qty-control hidden" data-name="Cheesy Pizza" data-price="8.99">
+    <button class="minus">-</button>
+    <span class="qty" style="color: #111;">0</span>
+    <button class="plus">+</button>
+  </div>
+</div>
+
+
+<div class="card">
+  <img src="./download.jfif" alt="Burger">
+  <h3 style="color: #111;">Juicy Burger</h3>
+  <p style="color: #111;">Only $6.99</p>
+
+  <!-- ✅ Add to Cart button OUTSIDE -->
+  <button class="add-btn">Add to Cart</button>
+
+  <!-- ✅ Hidden controls -->
+  <div class="qty-control hidden" data-name="Juicy Burger" data-price="6.99">
+    <button class="minus">-</button>
+    <span class="qty" style="color: #111;">0</span>
+    <button class="plus">+</button>
+  </div>
+</div>
+<!-- ================= ABOUT ================= -->
+<section style="text-align:center; padding:50px 20px;">
+  <div class="section-line"></div>
+  <h2>Fresh, Fast & Tasty!</h2>
+  <p>We serve the best fast food with fresh ingredients.</p>
+  <div class="section-line"></div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section style="background:#111; color:#fff; padding:50px 20px; text-align:center;">
+  <div class="section-line"></div>
+
+  <h2>Why Choose Us?</h2>
+
+  <div class="service-cards">
+    <div class="service-card">
+      <img src="https://img.icons8.com/?size=100&id=6M1qqDqQTtRd&format=png&color=FFFFFF">
+      <h3>Fast Delivery</h3>
+    </div>
+
+    <div class="service-card">
+      <img src="https://img.icons8.com/?size=100&id=PIQrqZ6SK4m6&format=png&color=FFFFFF">
+      <h3>Fresh Food</h3>
+    </div>
+
+    <div class="service-card">
+      <img src="https://img.icons8.com/?size=100&id=6M1qqDqQTtRd&format=png&color=FFFFFF">
+      <h3>24/7 Service</h3>
+    </div>
+  </div>
+
+  <div class="section-line"></div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section style="text-align:center; padding:50px 20px;">
+  <div class="section-line"></div>
+
+  <h2>Ready to Taste Heaven?</h2>
+  <a href="./menu.html">
+    <button class="order-btn">Order Now</button>
+  </a>
+
+  <div class="section-line"></div>
+</section>
+
+<!-- ================= FOOTER (SAME AS YOUR ORIGINAL) ================= -->
+  <!-- ================= FOOTER ================= -->
+<footer style="background:#111; color:#fff; padding:50px 20px 20px 20px; font-family:Arial, sans-serif; box-shadow: inset 0 10px 30px rgba(255,255,255,0.05);">
+
+  <!-- Top Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin-bottom:30px;"></div>
+
+  <div class="footer-container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:30px; max-width:1200px; margin:0 auto;">
+
+    <!-- About -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Cravely</h3>
+      <p>
+        <img src="https://img.icons8.com/?size=100&id=qxIfzLMYJwk8&format=png&color=FFFFFF" alt="">
+        Fresh, Tasty & Fast Food Delivered to Your Door
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Quick Links</h3>
+      <ul style="list-style:none; padding:0;">
+        <li style="margin-bottom:10px;"><a href="./food.html" style="text-decoration:none; color:#fff; transition:0.3s;">Home</a></li>
+        <li style="margin-bottom:10px;"><a href="./menu.html" style="text-decoration:none; color:#fff; transition:0.3s;">Menu</a></li>
+        <li style="margin-bottom:10px;"><a href="./cart.html" style="text-decoration:none; color:#fff; transition:0.3s;">Add to Cart</a></li>
+        <li style="margin-bottom:10px;"><a href="about.html" style="text-decoration:none; color:#fff; transition:0.3s;">About</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Contact Us</h3>
+      <p><img src="https://img.icons8.com/?size=100&id=7880&format=png&color=FFFFFF" alt=""> 123 FastFood Street, Food City</p>
+      <p><img src="https://img.icons8.com/?size=100&id=9730&format=png&color=FFFFFF" alt=""> +123 456 7890</p>
+      <p><img src="https://img.icons8.com/?size=100&id=Y2GfpkgYNp42&format=png&color=FFFFFF" alt=""> info@fastfoodheaven.com</p>
+
+      <!-- Social Icons -->
+      <div class="socials">
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=6Fsj3rv2DCmG&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=118497&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=BrU2BBoRXiWq&format=png&color=000000" alt=""></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin:20px 0;"></div>
+
+  <!-- Footer Bottom Text -->
+  <div class="footer-bottom" style="text-align:center; font-size:14px;">
+    <p>© 2026 Cravely. All rights reserved.</p>
+  </div>
+
+</footer>
+
+
+<!-- ================= YOUR ORIGINAL JS (UNCHANGED) ================= -->
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function getItem(name){
+  return cart.find(i => i.name === name);
+}
+
+function saveCart(){
+  localStorage.setItem("cart", JSON.stringify(cart));
+  updateCartCount();
+}
+
+function updateCartCount(){
+  let count = cart.reduce((sum,item)=> sum + item.qty, 0);
+  let el = document.getElementById("cart-count");
+  if(el) el.innerText = count;
+}
+
+function updateUI(){
+  document.querySelectorAll(".qty-control").forEach(box=>{
+    let name = box.dataset.name;
+    let item = getItem(name);
+    let qtySpan = box.querySelector(".qty");
+
+    qtySpan.innerText = item ? item.qty : 0;
+  });
+}
+
+document.querySelectorAll(".qty-control").forEach(box=>{
+  let name = box.dataset.name;
+  let price = parseFloat(box.dataset.price);
+
+  let plus = box.querySelector(".plus");
+  let minus = box.querySelector(".minus");
+
+  plus.addEventListener("click", ()=>{
+    let item = getItem(name);
+
+    if(item){
+      item.qty++;
+    }else{
+      cart.push({name, price, qty:1});
+    }
+
+    saveCart();
+    updateUI();
+  });
+
+ minus.addEventListener("click", () => {
+  let item = getItem(name);
+  if (!item) return;
+
+  item.qty--;
+
+  if (item.qty <= 0) {
+    cart = cart.filter(i => i.name !== name);
+
+    // UI reset instantly (IMPORTANT FIX)
+    let card = minus.closest(".card");
+    card.querySelector(".qty-control").classList.add("hidden");
+    card.querySelector(".add-btn").style.display = "inline-block";
+  }
+
+  saveCart();
+  updateUI();
+});
+  });
+
+updateCartCount();
+updateUI();
+</script>
+<script>// ================= ADD BUTTON SHOW CONTROLS =================
+document.querySelectorAll(".add-btn").forEach(btn => {
+  btn.addEventListener("click", function () {
+
+    let card = this.closest(".card");
+    let qtyBox = card.querySelector(".qty-control");
+
+    qtyBox.classList.remove("hidden"); // show - 1 +
+    this.style.display = "none";       // hide button
+
+  });
+});
+
+
+// ================= MINUS = 0 RESET UI =================
+document.querySelectorAll(".card").forEach(card => {
+
+  let minusBtn = card.querySelector(".minus");
+  let qtyBox = card.querySelector(".qty-control");
+  let addBtn = card.querySelector(".add-btn");
+
+  minusBtn.addEventListener("click", () => {
+
+    let qty = card.querySelector(".qty");
+
+    setTimeout(() => {
+      if (parseInt(qty.innerText) <= 0) {
+
+        qtyBox.classList.add("hidden"); // hide controls
+        addBtn.style.display = "inline-block"; // show Add to Cart
+
+      }
+    }, 50);
+
+  });
+
+});</script>
+
+<script src="navbar.js"></script>
+
+</body>
+</html>
